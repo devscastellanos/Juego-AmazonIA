@@ -1,0 +1,102 @@
+[
+  {
+    "id": "card-001",
+    "title": "Economía Circular",
+    "image": "economia-circular.jpg",
+    "cost": 3,
+    "description": "Implementa programas de reciclaje y reúso industrial.",
+    "effects": ["+2 presupuesto", "-1 deforestación"],
+    "rarity": "uncommon",
+    "category": "economy"
+  },
+  {
+    "id": "card-002",
+    "title": "Industria Solar",
+    "image": "industria-solar.jpg",
+    "cost": 4,
+    "description": "Construye plantas fotovoltaicas en zonas industriales.",
+    "effects": ["+2 territorio", "-3 emisiones"],
+    "rarity": "rare",
+    "category": "industry"
+  },
+  {
+    "id": "card-003",
+    "title": "Restauración Ribereña",
+    "image": "restauracion-riberena.jpg",
+    "cost": 3,
+    "description": "Rehabilita riberas para reducir erosión y mejorar hábitats.",
+    "effects": ["+1 biodiversidad", "-1 deforestación"],
+    "rarity": "common",
+    "category": "restoration"
+  },
+  {
+    "id": "card-004",
+    "title": "Ganadería Sostenible",
+    "image": "ganaderia-sostenible.jpg",
+    "cost": 3,
+    "description": "Implementa prácticas de pastoreo rotativo y restauración de pastizales.",
+    "effects": ["+1 población", "-1 deforestación"],
+    "rarity": "common",
+    "category": "agriculture"
+  },
+  {
+    "id": "card-005",
+    "title": "Ecoturismo",
+    "image": "ecoturismo.jpg",
+    "cost": 2,
+    "description": "Promueve turismo responsable que genera ingresos locales.",
+    "effects": ["+1 presupuesto", "+1 biodiversidad"],
+    "rarity": "uncommon",
+    "category": "tourism"
+  },
+  {
+    "id": "card-006",
+    "title": "Investigación Científica",
+    "image": "investigacion-cientifica.jpg",
+    "cost": 4,
+    "description": "Financia investigación para monitoreo y soluciones tecnológicas.",
+    "effects": ["+2 apoyo político", "+1 biodiversidad"],
+    "rarity": "rare",
+    "category": "science"
+  },
+  {
+    "id": "card-007",
+    "title": "Educación Ambiental",
+    "image": "educacion-ambiental.jpg",
+    "cost": 2,
+    "description": "Campañas de concienciación y formación comunitaria.",
+    "effects": ["+1 apoyo político"],
+    "rarity": "common",
+    "category": "education"
+  },
+  {
+    "id": "card-008",
+    "title": "Protección de Áreas",
+    "image": "areas-protegidas.jpg",
+    "cost": 5,
+    "description": "Establece nuevas áreas protegidas con medidas de gestión.",
+    "effects": ["+3 biodiversidad", "-1 territorio"],
+    "rarity": "epic",
+    "category": "conservation"
+  },
+  {
+    "id": "card-009",
+    "title": "Captura de Carbono",
+    "image": "captura-carbono.jpg",
+    "cost": 4,
+    "description": "Proyectos de captura y almacenamiento de carbono.",
+    "effects": ["+2 captura_carbono", "-1 emisiones"],
+    "rarity": "rare",
+    "category": "technology"
+  },
+  {
+    "id": "card-010",
+    "title": "Política Ambiental Fuerte",
+    "image": "politica-ambiental.jpg",
+    "cost": 0,
+    "description": "Instrumentos regulatorios que penalizan la deforestación.",
+    "effects": ["-2 deforestación", "+1 apoyo político"],
+    "rarity": "legendary",
+    "category": "policy"
+  }
+]
